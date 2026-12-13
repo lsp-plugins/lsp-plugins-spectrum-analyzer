@@ -10,7 +10,7 @@
 				)))));
 	$cd     =   ($nc == 1) ? 'a single audio channel' : (
 				($nc == 2) ? 'a pair of audio channels' :
-					"${nc} independent channels simultaneously"
+					"{$nc} independent channels simultaneously"
 				);
 ?>
 
