@@ -3,6 +3,7 @@
 *******************************************************************************
 
 === 1.0.43 ===
+* Fixed grammar in plugin's metadata.
 * Updated build scripts and dependencies.
 
 === 1.0.42 ===

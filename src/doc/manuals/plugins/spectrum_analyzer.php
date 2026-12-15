@@ -19,7 +19,7 @@
 	<?php if ($nc > 1) { ?>
 		Stereo channels also are possible to analyze by utilizing special modes and selecting corresponding channels.
 	<?php } ?>
-	It does not affect any changes to the input signal, so can be placed anywhere where the metering is needed.
+	It does not affect any changes to the input signal, so it can be placed anywhere the metering is needed.
 </p>
 <?php if ($nc > 1) {?>
 <p>
