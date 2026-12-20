@@ -26,7 +26,7 @@
 
 #define LSP_PLUGINS_SPECTRUM_ANALYZER_VERSION_MAJOR         1
 #define LSP_PLUGINS_SPECTRUM_ANALYZER_VERSION_MINOR         0
-#define LSP_PLUGINS_SPECTRUM_ANALYZER_VERSION_MICRO         42
+#define LSP_PLUGINS_SPECTRUM_ANALYZER_VERSION_MICRO         43
 
 #define LSP_PLUGINS_SPECTRUM_ANALYZER_VERSION  \
     LSP_MODULE_VERSION( \
@@ -138,11 +138,11 @@ namespace lsp
 
         static const port_item_t spectralizer_modes[] =
         {
-            { "Rainbow",    "spectrum.spc.rainbow" },
-            { "Fog",        "spectrum.spc.fog" },
-            { "Color",      "spectrum.spc.color" },
-            { "Lightning",  "spectrum.spc.lightning" },
-            { "Lightness",  "spectrum.spc.lightness" },
+            { "Rainbow",                "spectrum.spc.rainbow" },
+            { "Fog",                    "spectrum.spc.fog" },
+            { "Color",                  "spectrum.spc.color" },
+            { "Lightning",              "spectrum.spc.lightning" },
+            { "Lightness",              "spectrum.spc.lightness" },
             { NULL, NULL }
         };
 
@@ -461,7 +461,10 @@ namespace lsp
             "Spectrum Analyzer",
             B_ANALYZERS,
             "N4OjF2sJUHg",
-            "This plugin performs spectral analysis of up to 16 channels. Stereo channels\nalso are possible to analyze by utilizing special modes and selecting\ncorresponding channels. It does not affect any changes to the input signal,\nso can be placed anywhere where the metering is needed."
+            "This plugin performs spectral analysis of up to 16 channels. Stereo channels\n"
+            "also are possible to analyze by utilizing special modes and selecting\n"
+            "corresponding channels. It does not affect any changes to the input signal,\n"
+            "so it can be placed anywhere the metering is needed."
         };
 
         const plugin_t spectrum_analyzer_x1 =
